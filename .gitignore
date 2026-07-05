@@ -1,0 +1,16 @@
+# 数据文件（过大且受Kaggle条款约束，不入库）
+*.csv
+*.csv.gz
+*.zip
+*.xlsx
+*.parquet
+
+# 面试逐字稿（私人材料，不入库）
+*_面试逐字稿.md
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+.DS_Store
